@@ -1,5 +1,7 @@
 # MyMirror
 
+> 更新啦，瞧瞧新仓库：[TPUpdate-Cloudflare](https://github.com/Huaguang-XinZhe/TPUpdate-Cloudflare)
+
 MyMirror 是一个基于 Flask 的网站镜像服务，用于本地镜像和访问网站内容。该项目可以缓存和提供静态资源，并支持特定 API 请求的模拟响应。
 
 ## 功能特点
