@@ -115,6 +115,16 @@ def handle_download(path):
     logger.info(f"成功返回下载文件: {filename}")
     return response
 
+@app.route('/hello')
+def hello():
+    """返回问候信息"""
+    return {'message': 'Hello', 'greeting': 'world'}
+
+@app.route('/zh-hello')
+def zh_hello():
+    """返回中文问候"""
+    return {'message': '你好', 'greeting': '世界'}
+
 @app.route('/')
 def index():
     return send_from_directory(str(BASE_PATH / "static/plus"), 'index.html')

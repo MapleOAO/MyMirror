@@ -3,6 +3,7 @@ logs
 
 # 忽略虚拟环境
 .venv
+venv/
 
 # 忽略构建文件
 build
